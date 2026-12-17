@@ -78,7 +78,7 @@ describe("home page tests", () => {
             warning: "Os nad yw eich cyfrifon pecyn wedi'u paratoi gan ddefnyddio meddalwedd addas, gallent gael eu gwrthod.",
             fallback: "Rhybudd",
             prepare: "Paratoi eich cyfrifon pecyn",
-            checks: "Bydd y feddalwedd a ddefnyddiwch yn paratoi eich cyfrifon pecyn i chi. Ni ddylech orfod gwneud unrhyw wiriadau ychwanegol.",
+            checks: "Bydd y feddalwedd rydych chi'n ei defnyddio yn paratoi eich cyfrifon pecyn i chi. Ni ddylech chi orfod gwneud unrhyw wiriadau ychwanegol.",
             frc: "Os hoffech gael rhagor o wybodaeth, gallwch ddod o hyd i fanylion yr holl dacsonomegau sydd ar gael a chanllawiau adrodd digidol ar wefan y Cyngor Adrodd Ariannol (FRC).",
         },
     ])("should display software guidance in $language", async ({ language, payment, heading, software, findSoftware, warning, fallback, prepare, checks, frc }) => {
